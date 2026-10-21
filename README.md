@@ -1,62 +1,51 @@
 # Stefan Beierle
 
-**AI Engineer | LLM Reversing Specialist | ROCm Optimization Expert | Ethical Red Teaming Researcher**
+**Systems Architect | Mechanistic Interpretability & AI Safety Specialist | High-Throughput Inference Engineering**
 
-I build and reverse-engineer large language models for research and ethical applications. My work focuses on understanding the inner mechanisms of neural networks, patching architectures for transparency, and building scalable AI environments with ROCm and PyTorch.
+Independent researcher and systems architect focusing on sovereign runtime resilience, local bare-metal inference, and mechanistic interpretability. My work bridges low-level accelerator telemetry (CUDA/ROCm, virtual memory management, distributed fabrics) with latent activation steering and critical infrastructure AI safety.
 
-🔧 **Core Skills:**
-- Custom ROCm 6.1–6.3 Build Engineering
-- AMD GPU Optimization (RX 7900 Series)
-- LLM Reversing, Bias Detection & Filter Analysis
-- Ethical AI Red Teaming
-- Multi-LLM Architecture Design
-- JAX/Flax Model Deployment
-- Neural Patching & Activation Mapping
+---
 
-📦 Flagship Repositories:
-- [mistral-downproj-rlhf-patch](https://github.com/sbeierle/mistral-downproj-rlhf-patch) – surgical patching via down_proj
-- [qwen3-unfiltered-study](https://github.com/...) (WIP)
-- [deepseek-coder-opsim](https://github.com/...) (coming soon)
+### 🔬 Core Architecture & Research Domains
 
+- **Inference Engine Telemetry & Scaling:** Root-cause forensics for vLLM & SGLang (KV-cache thrashing, Radix-tree eviction, multi-process CUDA driver context taxes, distributed NCCL/IMEX topologies).
+- **Mechanistic Interpretability & Latent Control:** Neural weight patching (`down_proj`, `lm_head`), activation steering, and deterministic safety override design for sovereign deployment.
+- **Bare-Metal & Accelerated Infrastructure:** Custom ROCm builds, NVIDIA multi-node fabrics (MNNVL), kernel-level profiling, and memory-bandwidth bounded roofline optimization.
+- **Adversarial Resilience & Evaluation:** White-box safety verification, constraint leakage analysis, and alignment stress-testing.
 
-🌐 **Active in:**
-- Karlsruhe, Germany
-- Makkah, Saudi Arabia
+---
 
+### 📦 Key Projects & Audits
 
-🌐 Languages: 🇩🇪 Deutsch | 🇺🇸 English | 🇸🇦 Arabic
+- **[BlackSky-Havarie / Venom](https://github.com/sbeierle)** – Open-source frameworks for mechanistic interpretability, latent control steering, and runtime emergency override.
+- **[mistral-downproj-rlhf-patch](https://github.com/sbeierle/mistral-downproj-rlhf-patch)** – Targeted activation steering and surgical representation patching via projection subgraphs.
+- **Upstream Inference Telemetry** – Root-cause isolation for high-worker VMM initialization bottlenecks on next-gen multi-node architectures (SGLang).
 
-🚀 **Passion:** *"Built with Courage. Built with Fire. Built with Fame."*
+---
 
-📬 **Contact me via:**
-- GitHub: [@sbeierle](https://github.com/sbeierle) 
+### 🛠️ Technology Stack & Telemetry
 
+- **Engines & Serving:** vLLM, SGLang, llama.cpp, Triton, PyTorch
+- **Hardware & Drivers:** AMD ROCm (RDNA3 / CDNA), NVIDIA CUDA / MNNVL, Linux Bare-Metal, PCIe/Fabric Diagnostics
+- **Languages:** Python, C/C++, Bash
 
-#  ستيفان بيرله
+---
 
-**مهندس ذكاء اصطناعي | خبير في تحليل النماذج العكسية (LLM Reversing) | متخصص في تحسين أداء ROCm | باحث في اختبارات الاختراق الأخلاقية (Ethical Red Teaming)**
+### 🌐 Presence & Publications
 
-أنا أعمل على بناء وتحليل نماذج اللغة الكبيرة لأغراض بحثية وأخلاقية. يرتكز عملي على فهم الآليات الداخلية للشبكات العصبية، وتعديل البنية لتوفير الشفافية، وبناء بيئات قابلة للتوسع باستخدام ROCm و PyTorch.
+- **Locations:** Karlsruhe, Germany | Makkah, Saudi Arabia
+- **ORCID:** [0009-0005-8512-3839](https://orcid.org/0009-0005-8512-3839)
+- **Languages:** 🇩🇪 German (Native) | 🇺🇸 English (Fluent) | 🇸🇦 Arabic (Professional)
 
-🔧 **المهارات الأساسية:**
-- بناء بيئات ROCm حسب الطلب (الإصدار 6.1–6.3)
-- تحسين الأداء على كروت AMD GPU (سلسلة RX 7900)
-- تحليل النماذج العكسية (LLM Reversing)، وكشف التحيز، وتحليل الفلاتر
-- اختبارات الاختراق الأخلاقية على النماذج الذكية
-- تصميم هياكل متعددة النماذج (Multi-LLM Architectures)
-- نشر النماذج باستخدام JAX/Flax
-- رسم الخرائط العصبية وتعديلها (Neural Patching & Activation Mapping)
+---
 
-🌐 **العمل والنشاط:**
-- كارلسروه، ألمانيا
-- مكة المكرمة، المملكة العربية السعودية
+# ستيفان بيرله
 
-💬 **اللغات:**
-- الألمانية
-- الإنجليزية
-- العربية
+**مهندس معماري للأنظمة | باحث في أمن الذكاء الاصطناعي والتفسير الميكانيكي | متخصص في كفاءة الاستدلال عالي الأداء**
 
-🚀 **شعار شخصي:** *"تم البناء بالشجاعة. تم البناء بالنار. تم البناء بالمجد."*
+مهندس وباحث مستقل يركز على استقلالية تشغيل النماذج الكبيرة (LLMs)، وتحليل الآليات العصبية الداخلية (Mechanistic Interpretability)، والتحقق من موثوقية البنى التحتية الحساسة. يرتكز عملي على تحسين أداء المعالجات ومراقبة بروتوكولات الاتصال (CUDA / ROCm / MNNVL) وتوجيه التنشيط العصبي في النماذج محلياً.
 
-📬 **للتواصل معي عبر:**
-- GitHub: [@sbeierle](https://github.com/sbeierle) 
+### 🔧 مجالات التركيز التقنية:
+- **تحليل أعطال بيئات الاستدلال:** تشخيص مشاكل الذاكرة وجدولة المهام في محركات الاستدلال المتقدمة (vLLM / SGLang).
+- **التفسير الميكانيكي وتعديل الأوزان:** توجيه التنشيط العصبي الداخلي وهندسة بروتوكولات الأمان دون الاعتماد على السحابة.
+- **البنى التحتية الصلبة (Bare-Metal):** بناء بيئات مخصصة لـ ROCm و CUDA، وتحليل كفاءة الذاكرة وعرض النطاق الترددي للشرائح الحوسبية.
