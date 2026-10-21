@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="sb_background.png" alt="Stefan Beierle // Systems Architecture Banner" width="100%">
+</p>
+
+
 # Stefan Beierle
 
 **Systems Architect | Mechanistic Interpretability & AI Safety Specialist | High-Throughput Inference Engineering**
