@@ -22,11 +22,10 @@ Independent researcher and systems architect focusing on sovereign runtime resil
 
 ### 📦 Key Projects & Audits
 
-- **[inference-fail-lab](https://github.com/sbeierle/inference-fail-lab)** – Systematic root-cause forensics, bare-metal verification matrices, and cross-layer dispatch audits across **vLLM**, **SGLang**, and **FlashInfer** on NVIDIA Blackwell (`GB10` / `GB300 NVL`, SM103/SM121) and AMD CDNA/RDNA (`gfx90a`, `gfx950`/MI355X, `gfx1100`, `gfx1201`). Isolates Python scheduler-to-C++/ASM boundary failures and CUDA Graph replay hazards (`vllm#67110` / PR `#66444`, `vllm#62697` / PR `#63735`, `sglang#51278`, `flashinfer#9670`, `flashinfer#6558` / `#7883`).
-- **[BlackSky-Havarie / Venom](https://github.com/sbeierle)** – Open-source frameworks for mechanistic interpretability, latent control steering, and runtime emergency override.
-- **[mistral-downproj-rlhf-patch](https://github.com/sbeierle/mistral-downproj-rlhf-patch)** – Targeted activation steering and surgical representation patching via projection subgraphs.
+- **[inference-fail-lab](https://github.com/sbeierle/inference-fail-lab)** – Systematic root-cause forensics, bare-metal verification matrices, and cross-layer dispatch audits across **vLLM**, **SGLang**, and **FlashInfer** on NVIDIA Blackwell (`GB10` / `GB300 NVL` / `B200`, `SM100`/`SM103`/`SM121`) and AMD CDNA/RDNA (`gfx90a`, `gfx942`/MI300X, `gfx950`/MI355X, `gfx1100`, `gfx1201`). Isolates Python scheduler-to-C++/ASM boundary failures, PTX barrier hazards, and CUDA Graph replay bugs (`vllm#67110` / PR `#66444`, `vllm#62697` / PR `#63735`, `vllm#70568` / PR `#70651`, `sglang#51278` / `ROCm/aiter#7613`, `sglang#53652` / PR `#53942`, `sglang#51009` / PR `#53947`, `flashinfer#9670` / PR `#10034`, `flashinfer#10120` / PR `#10126`).
+- **BlackSky-Havarie / Venom** – Open-source frameworks for mechanistic interpretability, latent control steering, and runtime emergency override.
+- **mistral-downproj-rlhf-patch** – Targeted activation steering and surgical representation patching via projection subgraphs.
 - **Upstream Inference Telemetry** – Root-cause isolation for high-worker VMM initialization bottlenecks on next-gen multi-node architectures (`sglang#45345` / PR `#45384`).
-
 ---
 
 ### 🛠️ Technology Stack & Telemetry
@@ -44,6 +43,12 @@ Independent researcher and systems architect focusing on sovereign runtime resil
 - **Languages:** 🇩🇪 German (Native) | 🇺🇸 English (Fluent) | 🇸🇦 Arabic (Professional)
 
 ---
+### 🌐 Presence, Audits & Contact
+
+- **Advisory & Audits:** Available for independent cross-layer runtime audits, failure triage, and pre-deployment kernel-path verification (`CUDA` / `ROCm`).
+- **Contact:** `stefan.beierle@pm.me` | [LinkedIn](https://www.linkedin.com/in/stefan-beierle/) | [ORCID `0009-0005-8512-3839`](https://orcid.org/0009-0005-8512-3839)
+- **Locations:** Karlsruhe, Germany | Makkah, Saudi Arabia
+- **Languages:** 🇩🇪 German (Native) | 🇺🇸 English (Fluent) | 🇸🇦 Arabic (Professional)
 
 # ستيفان بيرله
 
