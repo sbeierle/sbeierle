@@ -36,13 +36,7 @@ Independent researcher and systems architect focusing on sovereign runtime resil
 
 ---
 
-### 🌐 Presence & Publications
 
-- **Locations:** Karlsruhe, Germany | Makkah, Saudi Arabia
-- **ORCID:** [0009-0005-8512-3839](https://orcid.org/0009-0005-8512-3839)
-- **Languages:** 🇩🇪 German (Native) | 🇺🇸 English (Fluent) | 🇸🇦 Arabic (Professional)
-
----
 ### 🌐 Presence, Audits & Contact
 
 - **Advisory & Audits:** Available for independent cross-layer runtime audits, failure triage, and pre-deployment kernel-path verification (`CUDA` / `ROCm`).
