@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="sb_background.png" alt="Stefan Beierle // Systems Architecture Banner" width="100%">
+</p>
+
 # Stefan Beierle
 
-Independent GPU inference and runtime systems analyst, Mecca, Saudi Arabia (remote).
+Independent GPU inference and runtime systems analyst, Makkah, Saudi Arabia (remote).
 
 I trace failures in LLM serving engines (vLLM, SGLang, TensorRT-LLM, FlashInfer) from the visible symptom down to the kernel, dispatch or synchronization path that causes it. Each case ends in a standalone reproduction or a code-level analysis, and where the cause is clear, in a fix submitted upstream.
 
@@ -48,4 +52,18 @@ Independent, self-funded measurements of sovereign and open-weight models.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/stefan-beierle)
+- Available for independent runtime audits, failure triage and pre-deployment kernel-path verification (CUDA / ROCm).
+- `stefan.beierle@pm.me` · [LinkedIn](https://www.linkedin.com/in/stefan-beierle/) · [ORCID `0009-0005-8512-3839`](https://orcid.org/0009-0005-8512-3839)
+- Languages: German (native) · English (fluent) · Arabic (professional)
+
+---
+
+# ستيفان بيرله
+
+محلل مستقل لأنظمة الاستدلال على وحدات معالجة الرسومات وبيئات التشغيل، مكة المكرمة (عن بُعد).
+
+أتتبع أعطال محركات تشغيل النماذج الكبيرة (`vLLM` و `SGLang` و `TensorRT-LLM` و `FlashInfer`) من العرَض الظاهر حتى مسار النواة أو التوزيع أو التزامن المسبب له، وأوثق كل حالة بإعادة إنتاج مستقلة أو تحليل على مستوى الشيفرة، وأقدّم الإصلاح للمشروع الأصلي حين يتضح السبب.
+
+- **التحليل الجنائي لنوى المعالجات ([gpu-kernel-forensics](https://github.com/sbeierle/gpu-kernel-forensics)):** أدوات تشخيص مستقلة وتحليل جذري للأعطال في محركات الاستدلال.
+- **مختبر تحليل أعطال الاستدلال ([inference-fail-lab](https://github.com/sbeierle/inference-fail-lab)):** أرشيف الحالات المرجعية مع المساهمات البرمجية المقدّمة للمشاريع مفتوحة المصدر.
+- **للتواصل والاستشارات المستقلة:** `stefan.beierle@pm.me` | [ORCID `0009-0005-8512-3839`](https://orcid.org/0009-0005-8512-3839)
