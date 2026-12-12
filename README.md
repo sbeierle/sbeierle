@@ -41,6 +41,12 @@ Selected cases with the full chain: upstream issue, root-cause write-up, fix.
 - [**gpu-kernel-forensics**](https://github.com/sbeierle/gpu-kernel-forensics): cross-layer root-cause analysis and standalone diagnostic harnesses for GPU inference runtimes.
 - [**inference-fail-lab**](https://github.com/sbeierle/inference-fail-lab): edge-case verification, failure telemetry and kernel invariants in LLM serving engines; home of the case files above.
 
+## Stack
+
+- **Inference engines & kernel libraries:** vLLM, SGLang, TensorRT-LLM, FlashInfer, LiteLLM, PyTorch
+- **Kernels, compilers & collectives:** CUDA, ROCm / HIP, Triton, CuTe DSL, PTX (`mbarrier`, `NVSHMEM`, `NCCL`, CUDA Graphs)
+- **Hardware & languages:** NVIDIA Hopper / Blackwell (`SM90`, `SM100`, `SM103`, `SM120`, `SM121` / `GB10`), AMD CDNA / RDNA (`gfx942` / `MI300X`, `gfx950` / `MI355X`, `gfx1100`), Python, C/C++
+
 ## Model audits
 
 Independent, self-funded measurements of sovereign and open-weight models.
