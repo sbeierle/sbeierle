@@ -1,7 +1,7 @@
 ← [Back to Overview](README.md)
 
 <p align="center">
-  <img src="sb_background.png" alt="Stefan Beierle // Systems Architecture Banner" width="100%">
+  <img src="banner_gpu_blueprint.png" alt="Stefan Beierle // Systems Architecture Banner" width="100%">
 </p>
 
 # Stefan Beierle
