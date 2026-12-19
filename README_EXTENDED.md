@@ -12,18 +12,18 @@ I trace failures in LLM serving engines (vLLM, SGLang, TensorRT-LLM, FlashInfer)
 
 ## Upstream contributions
 
-Status as of 2026-12-12. "open" means submitted and under review, not merged.
+Status as of 2026-12-19. "open" means submitted and under review, not merged.
 
 | Project | PR | Status | What it addresses |
 |---|---|---|---|
-| FlashInfer | [#10784](https://github.com/flashinfer-ai/flashinfer/pull/10784) | open | `mm_fp4` cuDNN backend: refuse a non-contiguous `out` when the override-shape path is unavailable |
+| FlashInfer | [#10784](https://github.com/flashinfer-ai/flashinfer/pull/10784) | **merged** (2026-12-15) | `mm_fp4` cuDNN backend: refuse a non-contiguous `out` when the override-shape path is unavailable |
 | FlashInfer | [#10498](https://github.com/flashinfer-ai/flashinfer/pull/10498) | open | `mega_mhc`: refuse `split_barriers` shared across plans with separate launch epochs |
 | FlashInfer | [#10489](https://github.com/flashinfer-ai/flashinfer/pull/10489) | open | `merge_state_in_place`: validate a float32 `s` and a contiguous byte mask |
 | FlashInfer | [#10126](https://github.com/flashinfer-ai/flashinfer/pull/10126) | open | `MixedCommHandler`: broadcast the NVSHMEM uid on device |
 | vLLM | [#71294](https://github.com/vllm-project/vllm/pull/71294) | open | Tracing: delegate OTLP gRPC TLS/insecure selection to the OpenTelemetry SDK |
 | vLLM | [#70651](https://github.com/vllm-project/vllm/pull/70651) | open | `dsv3_fused_a_gemm`: guard `mbarrier.init` to lane 0 |
 | SGLang | [#53942](https://github.com/sgl-project/sglang/pull/53942) | open | ROCm: native FP8 quantization fallbacks with token padding |
-| TensorRT-LLM | [#23140](https://github.com/NVIDIA/TensorRT-LLM/pull/23140) | open, approved | Trace replay: end the steady-state window in completion order |
+| TensorRT-LLM | [#23140](https://github.com/NVIDIA/TensorRT-LLM/pull/23140) | open, approved, formatter fix pushed | Trace replay: end the steady-state window in completion order |
 | SGLang | [#53947](https://github.com/sgl-project/sglang/pull/53947) | closed | QSA pending index-key ring sizing; closed in favour of the earlier [#46125](https://github.com/sgl-project/sglang/pull/46125) |
 | LiteLLM | [#55509](https://github.com/BerriAI/litellm/pull/55509) | closed | OpenRouter image-only model routing; superseded by a fix on `main` |
 
