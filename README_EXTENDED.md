@@ -20,6 +20,7 @@ Status as of 2026-12-19. "open" means submitted and under review, not merged.
 | FlashInfer | [#10498](https://github.com/flashinfer-ai/flashinfer/pull/10498) | open | `mega_mhc`: refuse `split_barriers` shared across plans with separate launch epochs |
 | FlashInfer | [#10489](https://github.com/flashinfer-ai/flashinfer/pull/10489) | open | `merge_state_in_place`: validate a float32 `s` and a contiguous byte mask |
 | FlashInfer | [#10126](https://github.com/flashinfer-ai/flashinfer/pull/10126) | open | `MixedCommHandler`: broadcast the NVSHMEM uid on device |
+| vLLM | [#75825](https://github.com/vllm-project/vllm/pull/75825) | open | Multi-slice FP8 LoRA kernels ([#75787](https://github.com/vllm-project/vllm/issues/75787)): preserve `WEIGHT_DTYPE` and gate `b_scale_ptr` on `use_fp8_w8a8` |
 | vLLM | [#71294](https://github.com/vllm-project/vllm/pull/71294) | open | Tracing: delegate OTLP gRPC TLS/insecure selection to the OpenTelemetry SDK |
 | vLLM | [#70651](https://github.com/vllm-project/vllm/pull/70651) | open | `dsv3_fused_a_gemm`: guard `mbarrier.init` to lane 0 |
 | SGLang | [#53942](https://github.com/sgl-project/sglang/pull/53942) | open | ROCm: native FP8 quantization fallbacks with token padding |
