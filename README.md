@@ -10,7 +10,7 @@
 
 | Track Record | Target Stacks | Hardware | Mode |
 | :---: | :---: | :---: | :---: |
-| **25+ Audits · 10+ PRs** | **vLLM · SGLang · TRT-LLM · FlashInfer** | **Blackwell / Hopper · ROCm** | **100% Async** |
+| **26 Audits · 10 PRs (1 Merged)** | **vLLM · SGLang · TRT-LLM · FlashInfer** | **Blackwell / Hopper · ROCm** | **100% Async** |
 
 | Cross-Layer Focus | Coverage | Typical Pain Points |
 | :--- | :---: | :--- |
